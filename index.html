@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Game Prompt</title>
+    <link rel="stylesheet" href="style.css">
+    <script>
+        document.addEventListener("DOMContentLoaded", function () {
+            const button = document.getElementById("button");
+            button.addEventListener("click", function () {
+                let isUserReady = confirm("Are you ready to play the game?");
+                console.log(isUserReady);
+                if (isUserReady) {
+                    alert("User Confirmation Status!");
+                    document.getElementById("result").textContent = "User is Ready wowwwwwwers!";
+                } else {
+                    document.getElementById("result").textContent = "User is not ready.";
+                }
+            });
+        });
+    </script>
+</head>
+<body>
+    <h1>User Confirmation Status</h1>
+    <p>Click the button below to begin your adventure.</p>
+    <button id="button">Start Game</button>
+    <p id="result"></p>
+</body>
+</html>
